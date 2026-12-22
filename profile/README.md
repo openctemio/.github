@@ -1,51 +1,34 @@
-<p align="center">
+<p>
+<a href="https://openctem.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-horizontal-dark.svg">
-    <img alt="OpenCTEM" src="assets/lockup-horizontal-light.svg" width="380">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img alt="OpenCTEM. See what an attacker would use first. Scope, discover, prioritize, validate, mobilize." src="assets/hero-light.svg" width="100%">
   </picture>
+</a>
 </p>
 
-<h3 align="center">Open-source Continuous Threat Exposure Management</h3>
+OpenCTEM is an open-source platform for continuous threat exposure management. You run it yourself. It keeps track of what you own, finds what is exposed, tells you what to fix first, and closes a finding only when there is proof that the fix worked.
 
-<p align="center">
-  <a href="https://openctem.io">openctem.io</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://docs.openctem.io">Documentation</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/openctemio/openctem">Get started</a>
-</p>
+**[Install it](https://docs.openctem.io)** &nbsp;&nbsp; [Read the docs](https://docs.openctem.io) &nbsp;&nbsp; [See the product](https://openctem.io/product) &nbsp;&nbsp; [Browse the code](https://github.com/openctemio/openctem)
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/console-dark.png">
+  <img alt="The OpenCTEM console with example data" src="assets/console-light.png" width="100%">
+</picture>
 
-**OpenCTEM** runs the whole CTEM loop in one self-hostable platform: scope what matters, discover your attack surface, prioritise by real exploitability, validate with retests and pentest campaigns, and mobilise fixes until they are verified closed. It never auto-closes a finding without evidence, signs every job it sends to a sensor, and keeps each tenant's data isolated.
+## Where to look
 
+| You want to | Start here |
+|---|---|
+| Run the platform | [openctem](https://github.com/openctemio/openctem), with [Helm charts](https://github.com/openctemio/helm-charts) for Kubernetes and [Ansible](https://github.com/openctemio/openctem-ansible) for a single server |
+| Scan from inside your network | [sensor](https://github.com/openctemio/sensor), and [connector-tenable](https://github.com/openctemio/connector-tenable) for Tenable Security Center |
+| Scan code in your pipelines | [ci](https://github.com/openctemio/ci) for GitHub and GitLab, with our tested [SAST rules](https://github.com/openctemio/sast-rules) |
+| Connect your own tool | [sdk-go](https://github.com/openctemio/sdk-go) and [ctis](https://github.com/openctemio/ctis), the open format for assets, findings and SBOMs |
+| Ask questions with your AI assistant | The platform's own [MCP server](https://docs.openctem.io/api/mcp.html): the assistant sees only what you may see |
+| Use the data feeds | [vulnfeed](https://github.com/openctemio/vulnfeed) for vulnerabilities, [programfeed](https://github.com/openctemio/programfeed) for public disclosure programs; both are signed |
 
-| Scope | Discover | Prioritise | Validate | Mobilise |
-|---|---|---|---|---|
-| Assets, owners, scope rules and approvals | EASM, cloud, code and network inventory | KEV, EPSS, reachability, attack paths | Retests, pentest campaigns, evidence | Grouped fixes, two-way tickets, verified close |
+## Take part
 
-### Repositories
+Report a bug or ask for a feature in the [issues](https://github.com/openctemio/openctem/issues). To send a change, read the [contributing guide](https://github.com/openctemio/.github/blob/main/CONTRIBUTING.md) first.
 
-| | Repository | What it is |
-|---|---|---|
-| Platform | [openctem](https://github.com/openctemio/openctem) | Go API and Next.js web console, all-in-one image |
-| Sensors | [sensor](https://github.com/openctemio/sensor) | Scanner runtime that runs close to your assets |
-| | [sdk-go](https://github.com/openctemio/sdk-go) | Go SDK, sensor kit and scanner integrations |
-| | [connector-tenable](https://github.com/openctemio/connector-tenable) | Tenable Security Center connector |
-| | [ci](https://github.com/openctemio/ci) | CI/CD scanner images and pipeline integrations |
-| Data | [ctis](https://github.com/openctemio/ctis) | CTEM Interchange Schema 2.0: the open format for assets, findings and SBOMs, with SARIF, CycloneDX, SPDX, CSAF, OpenVEX and OCSF adapters |
-| | [contract](https://github.com/openctemio/contract) | Platform-sensor contracts: capabilities, tool settings, transfer bundles |
-| | [vulnfeed](https://github.com/openctemio/vulnfeed) | Signed, normalised vulnerability feed |
-| | [programfeed](https://github.com/openctemio/programfeed) | Signed feed of public disclosure programs |
-| | [sast-rules](https://github.com/openctemio/sast-rules) | Tested, signed SAST rules |
-| Deploy | [helm-charts](https://github.com/openctemio/helm-charts) | Helm charts for Kubernetes |
-| | [openctem-ansible](https://github.com/openctemio/openctem-ansible) | Hardened single-VM install with Ansible |
-| Docs | [docs](https://github.com/openctemio/docs) | Source of [docs.openctem.io](https://docs.openctem.io) |
-
-### Contributing
-
-Issues and pull requests are welcome. Read the contributing guide in each repository; contributions are made under the [Contributor License Agreement](https://github.com/openctemio/openctem/blob/main/CLA.md).
-
-### Security
-
-Report vulnerabilities privately to **security@openctem.io** or through GitHub private vulnerability reporting. Never open a public issue for a security report. See the [security policy](https://github.com/openctemio/openctem/security/policy).
+Found a security problem? Write to **security@openctem.io** or use private vulnerability reporting on GitHub. Please do not open a public issue for it.
