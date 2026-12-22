@@ -24,7 +24,7 @@ OpenCTEM is an open-source platform for continuous threat exposure management. Y
 | Scan from inside your network | [sensor](https://github.com/openctemio/sensor), and [connector-tenable](https://github.com/openctemio/connector-tenable) for Tenable Security Center |
 | Scan code in your pipelines | [ci](https://github.com/openctemio/ci) for GitHub and GitLab, with our tested [SAST rules](https://github.com/openctemio/sast-rules) |
 | Connect your own tool | [sdk-go](https://github.com/openctemio/sdk-go) and [ctis](https://github.com/openctemio/ctis), the open format for assets, findings and SBOMs |
-| Ask questions with your AI assistant | The platform's own [MCP server](https://docs.openctem.io/api/mcp.html): the assistant sees only what you may see |
+| Ask questions with your AI assistant | The platform's own [MCP server](https://docs.openctem.io/api/mcp): the assistant sees only what you may see |
 | Use the data feeds | [vulnfeed](https://github.com/openctemio/vulnfeed) for vulnerabilities, [programfeed](https://github.com/openctemio/programfeed) for public disclosure programs; both are signed |
 
 ## Take part
