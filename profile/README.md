@@ -13,7 +13,7 @@ OpenCTEM is an open-source platform for continuous threat exposure management. Y
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/console-dark.png">
-  <img alt="The OpenCTEM console with example data" src="assets/console-light.png" width="100%">
+  <img alt="The OpenCTEM dashboard with example data: findings flow from scanners through open findings by priority to outcomes" src="assets/console-light.png" width="100%">
 </picture>
 
 ## Where to look
